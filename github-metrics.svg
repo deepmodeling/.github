@@ -218,14 +218,14 @@
                                 <rect x="0" y="0" width="220" height="8" fill="white" rx="5"/>
                             </mask>
                             <rect mask="url(#pr-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="1.3673805601317957" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="1.3673805601317957" y="0" width="2.701812191103789" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="4.069192751235585" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="2.6194398682042834" y="0" width="1.4497528830313016" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="4.069192751235585" y="0" width="15.024711696869852" height="8" fill="#da3633"/>
-                            <rect mask="url(#issues-bar)" x="19.093904448105437" y="0" width="15.370675453047776" height="8" fill="#ff7b72"/>
-                            <rect mask="url(#issues-bar)" x="34.464579901153215" y="0" width="141.1861614497529" height="8" fill="#8957e5"/>
-                            <rect mask="url(#issues-bar)" x="175.65074135090612" y="0" width="44.349258649093905" height="8" fill="#d2a8ff"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="1.3672781729689256" height="8" fill="#238636"/>
+                            <rect mask="url(#issues-bar)" x="1.3672781729689256" y="0" width="2.7016098839385996" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="4.068888056907525" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="2.6192437289404715" y="0" width="1.4496443279670534" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="4.068888056907525" y="0" width="15.023586671658554" height="8" fill="#da3633"/>
+                            <rect mask="url(#issues-bar)" x="19.09247472856608" y="0" width="15.369524522650693" height="8" fill="#ff7b72"/>
+                            <rect mask="url(#issues-bar)" x="34.461999251216774" y="0" width="141.1920628977911" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="175.65406214900787" y="0" width="44.34593785099214" height="8" fill="#d2a8ff"/>
                         </svg>
                         <div class="field blue fill-width">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -244,7 +244,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#8957e5" fill-rule="evenodd" d="M5 3.254V3.25v.005a.75.75 0 110-.005v.004zm.45 1.9a2.25 2.25 0 10-1.95.218v5.256a2.25 2.25 0 101.5 0V7.123A5.735 5.735 0 009.25 9h1.378a2.251 2.251 0 100-1.5H9.25a4.25 4.25 0 01-3.8-2.346zM12.75 9a.75.75 0 100-1.5.75.75 0 000 1.5zm-8.5 4.5a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                 </svg>
-                                <span class="no-wrap">11262 <small>merged</small></span>
+                                <span class="no-wrap">11263 <small>merged</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -311,14 +311,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="268.59563620107616" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="268.59563620107616" y="0" width="168.49945292835054" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="437.0950891294267" y="0" width="9.440503789618784" height="8" fill="#3A4E3A"/>
-                    <rect mask="url(#languages-bar)" x="446.5355929190455" y="0" width="4.133017223478813" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="450.6686101425243" y="0" width="3.4835392151579327" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="454.1521493576822" y="0" width="2.9098901253483773" height="8" fill="#DA3434"/>
-                    <rect mask="url(#languages-bar)" x="457.06203948303056" y="0" width="1.8432242812227457" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="458.9052637642533" y="0" width="1.0947362357466524" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="268.5300800452015" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="268.5300800452015" y="0" width="168.56977276047198" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="437.0998528056734" y="0" width="9.438199645192906" height="8" fill="#3A4E3A"/>
+                    <rect mask="url(#languages-bar)" x="446.5380524508663" y="0" width="4.13200847767353" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="450.67006092853984" y="0" width="3.482688987495956" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="454.15274991603576" y="0" width="2.9100066352253764" height="8" fill="#DA3434"/>
+                    <rect mask="url(#languages-bar)" x="457.06275655126115" y="0" width="1.8427744053424042" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="458.90553095660357" y="0" width="1.0944690433963697" height="8" fill="#555555"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
