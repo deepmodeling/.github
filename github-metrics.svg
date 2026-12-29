@@ -96,7 +96,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                     </svg>
-                                    2058 Forkers
+                                    2059 Forkers
                                 </div>
                                 <div class="field">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -218,14 +218,14 @@
                                 <rect x="0" y="0" width="220" height="8" fill="white" rx="5"/>
                             </mask>
                             <rect mask="url(#pr-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="1.2785052228924525" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="1.2785052228924525" y="0" width="3.2043548624393114" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="4.4828600853317635" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="3.0587023686920696" y="0" width="1.424157716639694" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="4.4828600853317635" y="0" width="15.908489039282035" height="8" fill="#da3633"/>
-                            <rect mask="url(#issues-bar)" x="20.391349124613797" y="0" width="15.164042960129468" height="8" fill="#ff7b72"/>
-                            <rect mask="url(#issues-bar)" x="35.55539208474326" y="0" width="141.04016477857877" height="8" fill="#8957e5"/>
-                            <rect mask="url(#issues-bar)" x="176.59555686332203" y="0" width="43.40444313667795" height="8" fill="#d2a8ff"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="1.278411180581096" height="8" fill="#238636"/>
+                            <rect mask="url(#issues-bar)" x="1.278411180581096" y="0" width="3.2203015814637737" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="4.498712762044869" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="3.0746598013975723" y="0" width="1.424052960647297" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="4.498712762044869" y="0" width="15.907318867230599" height="8" fill="#da3633"/>
+                            <rect mask="url(#issues-bar)" x="20.406031629275468" y="0" width="15.162927546892238" height="8" fill="#ff7b72"/>
+                            <rect mask="url(#issues-bar)" x="35.56895917616771" y="0" width="141.02979036410446" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="176.59874954027217" y="0" width="43.40125045972784" height="8" fill="#d2a8ff"/>
                         </svg>
                         <div class="field blue fill-width">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -238,7 +238,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#238636" fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                 </svg>
-                                <span class="no-wrap">277 <small>open</small></span>
+                                <span class="no-wrap">278 <small>open</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -271,7 +271,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#56d364" fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                 </svg>
-                                <span class="no-wrap">198 <small>open</small></span>
+                                <span class="no-wrap">199 <small>open</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -311,14 +311,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="266.3809141644244" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="266.3809141644244" y="0" width="170.53090142043982" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="436.91181558486426" y="0" width="9.462508099268423" height="8" fill="#3A4E3A"/>
-                    <rect mask="url(#languages-bar)" x="446.37432368413266" y="0" width="4.142650627881735" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="450.5169743120144" y="0" width="3.5393927561746192" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="454.056367068189" y="0" width="3.004191680949782" height="8" fill="#DA3434"/>
-                    <rect mask="url(#languages-bar)" x="457.0605587491388" y="0" width="1.8475205432381647" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="458.90807929237695" y="0" width="1.091920707623061" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="259.36822512679646" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="259.36822512679646" y="0" width="173.80726481828728" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="433.1754899450837" y="0" width="12.98020845586285" height="8" fill="#3A4E3A"/>
+                    <rect mask="url(#languages-bar)" x="446.15569840094656" y="0" width="4.219120831978301" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="450.3748192329249" y="0" width="3.583711012549329" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="453.9585302454742" y="0" width="3.0423900232719587" height="8" fill="#DA3434"/>
+                    <rect mask="url(#languages-bar)" x="457.0009202687462" y="0" width="1.8816243781266648" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="458.8825446468729" y="0" width="1.117455353127184" height="8" fill="#555555"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
