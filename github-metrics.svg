@@ -133,14 +133,14 @@
                                 <rect x="0" y="0" width="220" height="8" fill="white" rx="5"/>
                             </mask>
                             <rect mask="url(#issues-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="11.382878645343368" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="11.382878645343368" y="0" width="16.018814675446848" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="27.401693320790216" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="27.401693320790216" y="0" width="0" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="27.401693320790216" y="0" width="105.42615239887111" height="8" fill="#8957e5"/>
-                            <rect mask="url(#issues-bar)" x="132.82784571966133" y="0" width="87.17215428033866" height="8" fill="#d2a8ff"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="11.380737396538752" height="8" fill="#238636"/>
+                            <rect mask="url(#issues-bar)" x="11.380737396538752" y="0" width="16.057185854025583" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="27.437923250564335" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="27.437923250564335" y="0" width="0" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="27.437923250564335" y="0" width="105.40632054176072" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="132.84424379232505" y="0" width="87.15575620767494" height="8" fill="#d2a8ff"/>
                             <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="214.32925682031984" y="0" width="5.670743179680151" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="214.3303235515425" y="0" width="5.669676448457487" height="8" fill="#c9d1d9"/>
                         </svg>
                         <div class="field blue fill-width">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -154,7 +154,7 @@
                                     <path fill="#238636" d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                     <path fill="#238636" fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                                 </svg>
-                                <span class="no-wrap">662 <small>open</small></span>
+                                <span class="no-wrap">663 <small>open</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -188,7 +188,7 @@
                                     <path fill="#56d364" d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                     <path fill="#56d364" fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                                 </svg>
-                                <span class="no-wrap">387 <small>open</small></span>
+                                <span class="no-wrap">388 <small>open</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -218,14 +218,14 @@
                                 <rect x="0" y="0" width="220" height="8" fill="white" rx="5"/>
                             </mask>
                             <rect mask="url(#pr-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="1.1621423330887748" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="1.1621423330887748" y="0" width="3.1958914159941307" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="4.358033749082906" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="2.9376375641966255" y="0" width="1.4203961848862803" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="4.358033749082906" y="0" width="15.898752751283931" height="8" fill="#da3633"/>
-                            <rect mask="url(#issues-bar)" x="20.256786500366836" y="0" width="15.204695524578135" height="8" fill="#ff7b72"/>
-                            <rect mask="url(#issues-bar)" x="35.46148202494497" y="0" width="140.9743213499633" height="8" fill="#8957e5"/>
-                            <rect mask="url(#issues-bar)" x="176.4358033749083" y="0" width="43.56419662509171" height="8" fill="#d2a8ff"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="1.1620570757831412" height="8" fill="#238636"/>
+                            <rect mask="url(#issues-bar)" x="1.1620570757831412" y="0" width="3.211796640011738" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="4.373853715794879" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="2.9535617342821507" y="0" width="1.4202919815127282" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="4.373853715794879" y="0" width="15.897586383977698" height="8" fill="#da3633"/>
+                            <rect mask="url(#issues-bar)" x="20.271440099772576" y="0" width="15.203580074829432" height="8" fill="#ff7b72"/>
+                            <rect mask="url(#issues-bar)" x="35.47502017460201" y="0" width="140.96397916513828" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="176.4389993397403" y="0" width="43.56100066025971" height="8" fill="#d2a8ff"/>
                         </svg>
                         <div class="field blue fill-width">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -238,7 +238,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#238636" fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                 </svg>
-                                <span class="no-wrap">270 <small>open</small></span>
+                                <span class="no-wrap">271 <small>open</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -271,7 +271,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#56d364" fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                 </svg>
-                                <span class="no-wrap">198 <small>open</small></span>
+                                <span class="no-wrap">199 <small>open</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
